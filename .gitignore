@@ -25,3 +25,4 @@ dist/
 # System
 .DS_Store
 Thumbs.db
+backend/tidb-ca.pem
